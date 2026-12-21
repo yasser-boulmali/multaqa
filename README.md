@@ -1,0 +1,1 @@
+Built with AI assistance (Claude). I handled the organizers' requirements and deployment.
